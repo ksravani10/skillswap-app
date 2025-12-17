@@ -15,7 +15,7 @@ const Login = () => {
     e.preventDefault();
     try {
       // Connect to your Backend!
-      const res = await axios.post("http://localhost:5000/api/auth/login", {
+      const res = await axios.post("https://skillswap-app-z385.onrender.com/api/auth/login", {
         email,
         password,
       });

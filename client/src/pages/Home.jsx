@@ -11,7 +11,7 @@ const Home = () => {
   useEffect(() => {
     const fetchServices = async () => {
       try {
-        const res = await axios.get("http://localhost:5000/api/services");
+        const res = await axios.get("https://skillswap-app-z385.onrender.com/api/services");
         setServices(res.data);
       } catch (error) {
         console.error("Error fetching services", error);
@@ -31,7 +31,7 @@ const Home = () => {
       const config = { headers: { Authorization: `Bearer ${token}` } };
       
       const res = await axios.post(
-        "http://localhost:5000/api/transactions", 
+        "https://skillswap-app-z385.onrender.com/api/transactions", 
         { serviceId }, 
         config
       );

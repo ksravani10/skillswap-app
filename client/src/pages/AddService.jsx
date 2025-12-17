@@ -28,7 +28,7 @@ const AddService = () => {
         },
       };
 
-      await axios.post("http://localhost:5000/api/services", formData, config);
+      await axios.post("https://skillswap-app-z385.onrender.com/api/services", formData, config);
       navigate("/"); // Go back home after success
     } catch (error) {
       alert("Error posting service");

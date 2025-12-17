@@ -21,14 +21,14 @@ const Dashboard = () => {
 
         // 1. Fetch My Services
         const serviceRes = await axios.get(
-          "http://localhost:5000/api/services/my-services",
+          "https://skillswap-app-z385.onrender.com/api/services/my-services",
           config
         );
         setMyServices(serviceRes.data);
 
         // 2. Fetch My Transactions (Orders & Sales)
         const transRes = await axios.get(
-          "http://localhost:5000/api/transactions/my-transactions",
+          "https://skillswap-app-z385.onrender.com/api/transactions/my-transactions",
           config
         );
         setOrders(transRes.data.orders);
@@ -49,7 +49,7 @@ const Dashboard = () => {
     if (window.confirm("Are you sure you want to delete this service?")) {
       try {
         const config = { headers: { Authorization: `Bearer ${token}` } };
-        await axios.delete(`http://localhost:5000/api/services/${id}`, config);
+        await axios.delete(`https://skillswap-app-z385.onrender.com/api/services/${id}`, config);
 
         // Remove from UI immediately
         setMyServices(myServices.filter((service) => service._id !== id));

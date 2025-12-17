@@ -16,7 +16,7 @@ const Register = () => {
     e.preventDefault();
     try {
       // Call the Register API
-      const res = await axios.post("http://localhost:5000/api/auth/register", {
+      const res = await axios.post("https://skillswap-app-z385.onrender.com/api/auth/register", {
         name,
         email,
         password,
